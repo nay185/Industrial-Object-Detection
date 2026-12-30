@@ -1,0 +1,14 @@
+﻿path: ../dataset_grouped
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 5
+
+names:
+  0: cap
+  1: crumbled
+  2: label
+  3: no-cap
+  4: not-crumbled
